@@ -6,7 +6,8 @@
   "regions": ["iad1"],
   "functions": {
     "api/index.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "includeFiles": "views/**"
     }
   },
   "rewrites": [
@@ -14,5 +15,6 @@
       "source": "/(.*)",
       "destination": "/api/index.js"
     }
-  ]
+  ],
+  "outputDirectory": "public"
 }
