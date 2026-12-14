@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تم إنشاء الدعوة</title>
+  <style>
+    body { font-family: Tahoma, sans-serif; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    .card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 100%; max-width: 400px; text-align: center; }
+    h2 { color: #28a745; margin-bottom: 10px; }
+    .name { font-size: 20px; font-weight: bold; color: #333; margin: 10px 0 20px 0; }
+    img { margin: 15px 0; border: 1px solid #eee; padding: 10px; border-radius: 8px; }
+    .btn { display: inline-block; background: #6c757d; color: white; text-decoration: none; padding: 10px 20px; border-radius: 8px; margin-top: 15px; font-size: 14px; }
+    .btn:hover { background: #5a6268; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>✨ تم إنشاء الكود بنجاح</h2>
+    <div class="name"><%= name %></div>
+    <img src="<%= qrDataUrl %>" alt="QR Code" width="200" height="200" />
+    <p style="font-size: 13px; color: #666; word-break: break-all;">رابط التحقق: <a href="<%= url %>" target="_blank"><%= url %></a></p>
+    <br>
+    <a href="/" class="btn">إنشاء دعوة أخرى</a>
+  </div>
+</body>
+</html>
