@@ -99,4 +99,14 @@ app.get('/guest/:id', async (req, res) => {
   }
 });
 
+app.get('/guests', async (req, res) => {
+  try {
+    const guests = await getGuests();
+    res.json(guests);
+  } catch (e) {
+    console.error('Guests route error:', e);
+    res.status(500).json({ error: 'Failed to fetch guests' });
+  }
+});
+
 module.exports = app;
